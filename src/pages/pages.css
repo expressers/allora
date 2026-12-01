@@ -82,7 +82,7 @@
 .step-text { font-size: clamp(17px, 1.35vw, 21px); line-height: 1.55; max-width: 40ch; }
 @media (max-width: 760px) {
   .steps { grid-template-columns: 1fr; }
-  .steps-stage { top: var(--hdr); height: 38vh; z-index: 1; background: linear-gradient(var(--bg) 78%, rgba(0, 0, 0, 0)); }
+  .steps-stage { top: var(--hdr); height: 38vh; z-index: 1; background: linear-gradient(var(--bg) 78%, rgba(245, 242, 236, 0)); }
   .steps-ring { width: 32vh; }
   .step { min-height: 72dvh; }
 }
@@ -92,7 +92,7 @@
 .filda-copy { display: grid; gap: 28px; align-content: start; }
 .filda-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 20px); }
 .shot { display: grid; gap: 10px; }
-.shot img { width: 100%; aspect-ratio: 1; object-fit: cover; filter: grayscale(1) contrast(1.12); transition: filter 600ms var(--ease-out); }
+.shot img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .shot-a { grid-row: span 2; }
 .shot-a img { aspect-ratio: auto; height: 100%; min-height: 0; }
 @media (hover: hover) and (pointer: fine) { .shot:hover img { filter: none; } }
@@ -115,7 +115,7 @@
 .case-0 { grid-column: span 2; }
 .case-3 { grid-column: span 2; }
 .case-img { overflow: hidden; height: clamp(280px, 30vw, 500px); }
-.case-img img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.12); transition: filter 600ms var(--ease-out), transform 900ms var(--ease-out); }
+.case-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--ease-out); }
 .case-copy { display: grid; gap: 8px; }
 .case-copy h3 { display: flex; align-items: center; gap: 10px; font-weight: 800; font-variation-settings: 'wdth' 125; text-transform: uppercase; font-size: clamp(19px, 1.7vw, 26px); line-height: 1; }
 .case-copy h3 svg { flex: none; color: var(--red); transition: transform 300ms var(--ease-out); }
@@ -219,7 +219,7 @@
 .cform-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; margin-top: 8px; }
 .field { display: grid; gap: 8px; align-content: start; }
 .field-wide { grid-column: 1 / -1; }
-.field label { font: 500 12px/1.2 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: #d4cbc2; }
+.field label { font: 500 12px/1.2 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .field input, .field select, .field textarea { width: 100%; height: 52px; padding: 0 16px; background: var(--bg); border: 0; border-radius: 0; box-shadow: inset 0 0 0 1px var(--rule-2); color: var(--bone); font-size: 16px; transition: box-shadow 160ms ease; appearance: none; }
 .field textarea { height: auto; min-height: 160px; padding: 14px 16px; resize: vertical; line-height: 1.5; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; box-shadow: inset 0 0 0 1px var(--red), 0 0 0 1px var(--red); }

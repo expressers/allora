@@ -16,15 +16,15 @@ Content lives in `src/shared/content.ts` (source: the client's Apresentação In
 
 Cinematic. References: Station Six (Behance, red translucent disc over B&W photography, edge-to-edge type), Immersive Garden "Space Sustainability" and Active Theory "Sustainable Horizons" (Awwwards).
 
-- Theme: black `#000`, raised `#0d0b0a`, bone `#f1ebe3`, muted `#a39b94`, red `#ff2a1f`; official deep red `#a11111` under the red texture. One theme for every page.
+- Theme (light since Dec 2026, client feedback: "muito escuro"): paper `#f5f2ec`, raised `#ebe6de`, ink `#15110f` (token `--bone`, now the text role), muted `#5c5550`, red `#e0221a`; official deep red `#a11111` under the red texture; `--on-photo` white for copy set over photographs. One theme for every page.
 - Type: Anybody Variable at wide widths (wdth 110 to 150, weight 600 to 900) for titles and body; JetBrains Mono only for metadata, labels and form labels.
 - Shape: sharp corners everywhere (radius 0), 1px rules (`--rule`), inset 1px outlines instead of borders on controls and tags.
-- Photography: ALLORA's own photos stay B&W, or B&W turned red (`.duo`, multiply), with colour on hover (`.duo-hover`). Environmental stock photography runs in full colour, so the planet reads green against the black and red.
+- Photography: everything in full colour (client feedback: no black-and-white photos). Hovers scale the photo slightly instead of revealing colour. The only stylised image left is the red lens on the home Carbonómetro: a red multiply circle over a colour photo, following the pointer.
 - Motion: custom ease-out `cubic-bezier(0.23, 1, 0.32, 1)`; buttons scale to 0.97 on press; hovers gated behind `(hover: hover) and (pointer: fine)`; everything collapses under `prefers-reduced-motion`.
 
 ## Signatures
 
-- Home: Three.js tunnel of 44 dash rings. Ring 0 is the logo; scroll dives through Medir / Reduzir / Compensar; rings turn from red (emitted) to bone (compensated) at the 47 t climax.
+- Home: Three.js tunnel of 44 dash rings. Ring 0 is the logo; scroll dives through Medir / Reduzir / Compensar; rings turn from red (emitted) to ink (compensated) at the 47 t climax, the logo's own red-to-black story. On the light paper the tunnel renders without bloom and with light fog.
 - Reading ring (inner pages): the 28 dashes of the header logo turn from red to bone as the page is read. Same story as the tunnel, as a progress indicator.
 - Lens ring (inner page openers): the page's photo, B&W turned red, seen through the official 28-dash symbol; dashes draw in on load, the ring turns with scroll. The page word (SOBRE, SERVIÇOS…) runs edge to edge below it in `mix-blend-mode: difference`.
 - Carbonómetro: the symbol pinned beside Medir / Reduzir / Compensar; its dashes light from red to bone as the three steps pass.

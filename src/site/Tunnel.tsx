@@ -2,7 +2,6 @@ import { useEffect, useRef } from 'react'
 import * as THREE from 'three'
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js'
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js'
-import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js'
 import { reduceMotion } from '../shared/motion'
 
@@ -14,10 +13,11 @@ import { reduceMotion } from '../shared/motion'
  */
 export type TunnelState = { progress: number; visible: number }
 
-const RED = new THREE.Color('#ff2a1f')
+const RED = new THREE.Color('#e0221a')
 const DEEP = new THREE.Color('#7a0f0c')
 const DARK = new THREE.Color('#2a1a18')
-const BONE = new THREE.Color('#f1ebe3')
+// tema claro: o compensado é tinta, como no logótipo (do vermelho ao preto)
+const INK = new THREE.Color('#15110f')
 
 export function Tunnel({ stateRef }: { stateRef: React.MutableRefObject<TunnelState> }) {
   const mount = useRef<HTMLDivElement>(null)
@@ -33,12 +33,12 @@ export function Tunnel({ stateRef }: { stateRef: React.MutableRefObject<TunnelSt
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' })
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, mobile ? 1.5 : 1.75))
-    renderer.setClearColor(0x000000, 1)
+    renderer.setClearColor(0xf5f2ec, 1)
     renderer.outputColorSpace = THREE.SRGBColorSpace
     el.appendChild(renderer.domElement)
 
     const scene = new THREE.Scene()
-    scene.fog = new THREE.FogExp2(0x000000, 0.085)
+    scene.fog = new THREE.FogExp2(0xf5f2ec, 0.045)
     const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 200)
 
     const geo = new THREE.CapsuleGeometry(0.034, 0.42, 4, 8)
@@ -62,12 +62,12 @@ export function Tunnel({ stateRef }: { stateRef: React.MutableRefObject<TunnelSt
           else color.copy(DEEP).lerp(DARK, (f - 0.5) / 0.5)
         } else {
           const d = k / (RINGS - 1)
-          // emitted (red) -> transition (deep) -> compensated (bone)
+          // emitted (red) -> transition (deep) -> compensated (ink)
           if (d < 0.45) color.copy(RED)
           else if (d < 0.62) color.copy(RED).lerp(DEEP, (d - 0.45) / 0.17)
-          else color.copy(DEEP).lerp(BONE, Math.min(1, (d - 0.62) / 0.2))
+          else color.copy(DEEP).lerp(INK, Math.min(1, (d - 0.62) / 0.2))
           // a few sparks keep the eye moving
-          if ((i + k * 7) % 23 === 0) color.lerp(BONE, 0.5)
+          if ((i + k * 7) % 23 === 0) color.lerp(INK, 0.45)
         }
         mesh.setColorAt(k * PER + i, color)
       }
@@ -83,13 +83,12 @@ export function Tunnel({ stateRef }: { stateRef: React.MutableRefObject<TunnelSt
       pos[i * 3] = Math.cos(a) * r; pos[i * 3 + 1] = Math.sin(a) * r; pos[i * 3 + 2] = -Math.random() * RINGS * GAP
     }
     dustGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3))
-    const dust = new THREE.Points(dustGeo, new THREE.PointsMaterial({ color: 0xf1ebe3, size: 0.018, transparent: true, opacity: 0.4 }))
+    const dust = new THREE.Points(dustGeo, new THREE.PointsMaterial({ color: 0x15110f, size: 0.016, transparent: true, opacity: 0.22 }))
     scene.add(dust)
 
     const composer = new EffectComposer(renderer)
     composer.addPass(new RenderPass(scene, camera))
-    const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.6, 0.35, 0.42)
-    composer.addPass(bloom)
+    // sem bloom: sobre papel claro o brilho só lava o fundo
     composer.addPass(new OutputPass())
 
     const resize = () => {
