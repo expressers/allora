@@ -252,7 +252,7 @@ function Initiatives() {
     <section ref={root} id="iniciativas" className="recog">
       <div className="rc">
         <h2 className="rc-line">{words('O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores.')}</h2>
-        <p className="mono">Prémios Forbes Responsabilidade Social, 24 de Abril de 2026</p>
+        <p className="mono">Prémios Forbes Responsabilidade Social, 24 de abril de 2026</p>
       </div>
       <div className="rc-feature">
         <figure className="rc-img duo"><img src="/media/papel-semente.webp" alt="Papel Semente da ALLORA, lembranças de evento que se plantam" loading="lazy" /></figure>

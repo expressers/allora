@@ -203,7 +203,7 @@ export const forum = {
   name: 'Fórum Nacional de Negócios Sustentáveis',
   short: 'FNNS',
   edition: '2.ª edição',
-  date: '10 de Março de 2026',
+  date: '10 de março de 2026',
   venue: 'Hotel InterContinental, Luanda',
   facts: [
     { value: '2', label: 'edições realizadas' },
@@ -248,7 +248,7 @@ export const initiatives = [
 
 export const seedPaper = {
   name: 'Papel Semente',
-  award: 'Prémios Forbes Responsabilidade Social, 24 de Abril de 2026',
+  award: 'Prémios Forbes Responsabilidade Social, 24 de abril de 2026',
   text: 'O Papel Semente Angola transforma materiais biodegradáveis em papel ecológico com sementes incorporadas. Depois de usado, é plantado e dá origem a flores, ervas aromáticas ou espécies nativas. Inovação, economia circular e responsabilidade ambiental no mesmo gesto.',
 }
 
