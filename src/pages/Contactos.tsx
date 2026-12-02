@@ -17,8 +17,8 @@ const EMPTY: Fields = { nome: '', empresa: '', email: '', telefone: '', assunto:
 function validate(f: Fields, channel: Channel): Errors {
   const e: Errors = {}
   if (!f.nome.trim()) e.nome = 'Indique o seu nome.'
-  if (channel === 'email' && f.email && !/^\S+@\S+\.\S+$/.test(f.email)) e.email = 'Este email não parece completo. Confirme, por exemplo: nome@empresa.ao'
-  if (!f.email.trim() && !f.telefone.trim()) e.email = 'Deixe um email ou um telefone para lhe respondermos.'
+  if (channel === 'email' && f.email && !/^\S+@\S+\.\S+$/.test(f.email)) e.email = 'Este e-mail não parece completo. Confirme, por exemplo: nome@empresa.ao'
+  if (!f.email.trim() && !f.telefone.trim()) e.email = 'Deixe um e-mail ou um telefone para lhe respondermos.'
   if (f.mensagem.trim().length < 10) e.mensagem = 'Conte-nos um pouco mais, em pelo menos uma frase.'
   return e
 }
@@ -81,13 +81,13 @@ function ContactForm() {
 
   return (
     <form ref={form} id="formulario" className="cform" onSubmit={submit} noValidate aria-labelledby="form-title">
-      <h2 id="form-title" className="h-md">Escreva-nos</h2>
-      <p className="cform-intro">Preencha os campos e escolha como prefere enviar. Abrimos o seu email ou o WhatsApp com a mensagem já escrita.</p>
+      <h2 id="form-title" className="h-md">Contacte-nos</h2>
+      <p className="cform-intro">Preencha os campos e escolha a forma como pretende enviar a mensagem.</p>
       <div className="cform-grid">
         {field('nome', 'Nome', { autoComplete: 'name', required: true })}
-        {field('empresa', 'Empresa ou instituição', { autoComplete: 'organization' }, 'Opcional.')}
-        {field('email', 'Email', { type: 'email', autoComplete: 'email', inputMode: 'email' })}
-        {field('telefone', 'Telefone', { type: 'tel', autoComplete: 'tel', inputMode: 'tel' }, 'Opcional, se deixar o email.')}
+        {field('empresa', 'Empresa ou instituição', { autoComplete: 'organization' }, 'Opcional')}
+        {field('email', 'E-mail', { type: 'email', autoComplete: 'email', inputMode: 'email' })}
+        {field('telefone', 'Telefone', { type: 'tel', autoComplete: 'tel', inputMode: 'tel' }, 'Opcional, se deixar o e-mail.')}
         <div className="field field-wide">
           <label htmlFor="f-assunto">Assunto</label>
           <div className="select">
@@ -103,11 +103,11 @@ function ContactForm() {
         </div>
       </div>
       <div className="cform-actions">
-        <button type="submit" className="btn btn-lg" onClick={() => { channel.current = 'email' }}><EnvelopeSimple size={18} weight="bold" aria-hidden="true" />Enviar por email</button>
+        <button type="submit" className="btn btn-lg" onClick={() => { channel.current = 'email' }}><EnvelopeSimple size={18} weight="bold" aria-hidden="true" />Enviar por e-mail</button>
         <button type="submit" className="btn btn-lg btn-ghost" onClick={() => { channel.current = 'whatsapp' }}><WhatsappLogo size={18} weight="bold" aria-hidden="true" />Enviar por WhatsApp</button>
       </div>
       <p className="cform-status" role="status" aria-live="polite">
-        {sent === 'email' && <>Abrimos o seu programa de email com a mensagem preenchida. Se nada abriu, escreva directamente para <a href={`mailto:${contact.email}`}>{contact.email}</a>.</>}
+        {sent === 'email' && <>Abrimos o seu programa de e-mail com a mensagem preenchida. Se nada abriu, escreva diretamente para <a href={`mailto:${contact.email}`}>{contact.email}</a>.</>}
         {sent === 'whatsapp' && <>Abrimos o WhatsApp numa nova janela com a mensagem preenchida. Se não abriu, ligue para <a href={tel(contact.phones[0])}>{contact.phones[0]}</a>.</>}
       </p>
     </form>

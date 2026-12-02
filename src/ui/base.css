@@ -163,7 +163,7 @@ em { font-style: normal; color: var(--red); }
 .cta-band { position: relative; background: var(--red-deep) url('/media/textura-vermelha.webp') center / cover no-repeat; color: #fff; overflow: hidden; }
 .cta-band::before { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(120, 6, 6, 0.55), rgba(120, 6, 6, 0.1)); pointer-events: none; }
 .cta-inner { position: relative; max-width: 1500px; margin: 0 auto; padding: clamp(72px, 9vw, 140px) var(--gutter); display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: end; }
-.cta-title { font-weight: 900; font-variation-settings: 'wdth' 140; text-transform: uppercase; font-size: clamp(24px, 6.4vw, 78px); line-height: 0.9; letter-spacing: -0.02em; text-wrap: balance; }
+.cta-title { font-weight: 900; font-variation-settings: 'wdth' 140; text-transform: uppercase; font-size: clamp(24px, 4.8vw, 64px); line-height: 0.92; letter-spacing: -0.02em; text-wrap: balance; }
 .cta-side { display: grid; gap: 24px; justify-items: start; }
 .cta-side p { font-size: clamp(16px, 1.2vw, 19px); color: rgba(255, 255, 255, 0.92); max-width: 40ch; }
 @media (max-width: 860px) { .cta-inner { grid-template-columns: 1fr; align-items: start; } }

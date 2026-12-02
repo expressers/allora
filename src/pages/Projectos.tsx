@@ -19,7 +19,7 @@ function SeedPaper() {
     }, root)
     return () => ctx.revert()
   }, [])
-  const words = 'O Papel Semente venceu. Um papel que, depois de usado, se planta e dá flores.'.split(' ')
+  const words = 'O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores.'.split(' ')
   return (
     <section ref={root} className="sec seed" aria-labelledby="papel-semente">
       <h2 id="papel-semente" className="seed-line">{words.map((w, i) => <span key={i} className="w">{w} </span>)}</h2>
@@ -37,9 +37,9 @@ export default function Projectos() {
   return (
     <Page current="projectos">
       <PageHero
-        word="Projectos"
-        title="Projectos e iniciativas da ALLORA"
-        lead="Projectos que geram valor económico, social e ambiental, para empresas e para as comunidades onde trabalham."
+        word="Projetos"
+        title="Projetos e iniciativas da ALLORA"
+        lead="Projetos que geram valor económico, social e ambiental, para empresas e para as comunidades onde operam."
         img="/media/papel-semente.webp"
         alt="Lembranças de evento em Papel Semente, que se plantam depois de usadas"
       />
@@ -84,7 +84,7 @@ export default function Projectos() {
         </div>
       </section>
 
-      <CtaBand title="Tem um projecto com impacto em mente?" text="Desenhamos e executamos projectos de sustentabilidade com empresas, instituições e comunidades." topic="eventos" />
+      <CtaBand title="Tem um projeto com impacto em mente?" text="Desenhamos e executamos projetos de sustentabilidade com empresas, instituições e comunidades." topic="eventos" />
     </Page>
   )
 }

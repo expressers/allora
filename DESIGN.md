@@ -32,7 +32,7 @@ Cinematic. References: Station Six (Behance, red translucent disc over B&W photo
 
 ## Rules kept
 
-No eyebrows above headings, no section numbers, one accent (red), one CTA label ("Fale connosco") for the contact intent, zero em-dashes in copy, Portuguese of Angola (projectos, actividade, sector, contacto). The header carries a black scrim so the nav stays legible over scrolling copy; below 1100px the nav becomes a full-screen menu.
+No eyebrows above headings, no section numbers, one accent (red), one CTA label ("Fale connosco") for the contact intent, zero em-dashes in copy, Portuguese with the Acordo Ortográfico spelling adopted by the client's reviewer, Dr.ª Naomi de Carvalho, in Dec 2026 (projeto, setor, atuar, ativo; contacto stays). Routes keep their original slugs (`/projectos/`) so shared links do not break. The header carries a black scrim so the nav stays legible over scrolling copy; below 1100px the nav becomes a full-screen menu.
 
 ## Assets
 

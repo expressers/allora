@@ -21,7 +21,7 @@ function TunnelAct() {
         <div className="letterbox bottom" aria-hidden="true" />
         <h1 className="hero-title">
           <span className="ln"><span>Cuidamos do</span></span>
-          <span className="ln"><span>amanhã <em>hoje.</em></span></span>
+          <span className="ln"><span>amanhã, <em>hoje</em></span></span>
         </h1>
         <div className="hero-side">
           <p>Transformamos sustentabilidade em valor para empresas, comunidades e o futuro de Angola.</p>
@@ -110,7 +110,7 @@ function Numbers() {
   }, [])
   return (
     <section ref={root} id="impacto" className="tally" aria-labelledby="tally-title">
-      <h2 id="tally-title" className="tally-title" data-reveal>Impacto que se conta.</h2>
+      <h2 id="tally-title" className="tally-title" data-reveal>Impacto que se pode contar</h2>
       <ol className="tally-list">
         {numbers.map((n) => (
           <li key={n.label} className="tally-row">
@@ -175,7 +175,7 @@ function Lens() {
         ))}
         <div className="lens-copy">
           <h2 className="lens-title">Carbonómetro</h2>
-          <p>A solução da ALLORA para medir, reduzir e compensar a pegada carbónica. Na FILDA 2026 levámos ao recinto o primeiro stand com certificação Carbono Neutro em Angola, e cada visitante dos stands do BFA, do BCS e da OPAIA saiu a conhecer o seu número.</p>
+          <p>A solução da ALLORA para medir, reduzir e compensar a pegada carbónica. Na FILDA, instalámos o primeiro stand com certificação Carbono Neutro em Angola, e cada visitante dos stands do BFA, do BCS e da OPAIA descobriu a sua pegada de carbono.</p>
           <TextLink href="/carbonometro/">Ver o Carbonómetro</TextLink>
         </div>
       </div>
@@ -210,7 +210,7 @@ function Reel() {
       <div ref={track} className="reel-track">
         <div className="reel-intro">
           <h2 className="reel-title">{forum.name}</h2>
-          <p className="mono">{forum.edition}, {forum.date}. {forum.venue}.</p>
+          <p className="mono">{forum.edition}, {forum.date}. {forum.venue}</p>
           <p className="reel-text">{forum.text}</p>
           <TextLink href="/forum/">Ver o Fórum</TextLink>
         </div>
@@ -251,7 +251,7 @@ function Initiatives() {
   return (
     <section ref={root} id="iniciativas" className="recog">
       <div className="rc">
-        <h2 className="rc-line">{words('O Papel Semente venceu. Um papel que, depois de usado, se planta e dá flores.')}</h2>
+        <h2 className="rc-line">{words('O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores.')}</h2>
         <p className="mono">Prémios Forbes Responsabilidade Social, 24 de Abril de 2026</p>
       </div>
       <div className="rc-feature">
@@ -266,7 +266,7 @@ function Initiatives() {
           </article>
         ))}
       </div>
-      <TextLink href="/projectos/">Ver projectos</TextLink>
+      <TextLink href="/projectos/">Consulte os nossos projetos</TextLink>
     </section>
   )
 }
@@ -284,7 +284,7 @@ function Credits() {
         ))}
       </dl>
       <p className="credits-sectors" data-reveal>
-        Para {sectors.slice(0, -1).map((s) => s.toLowerCase()).join(', ')} e {sectors[sectors.length - 1].toLowerCase()}.
+        Para setores de {sectors.slice(0, -1).map((s) => s.toLowerCase()).join(', ')} e {sectors[sectors.length - 1].toLowerCase()}.
       </p>
       <div className="credits-more" data-reveal><TextLink href="/servicos/">Ver serviços</TextLink></div>
 
@@ -322,7 +322,7 @@ function Finale() {
         <a href={CONTACT_PAGE}>Contactos</a>
       </nav>
       <p className="finale-word" aria-hidden="true">ALLORA</p>
-      <footer className="ftr mono"><span>© 2026 ALLORA SU, LDA</span><span>Cuidamos do Amanhã Hoje</span></footer>
+      <footer className="ftr mono"><span>© 2026 ALLORA SU, LDA</span><span>Cuidamos do Amanhã, Hoje</span></footer>
     </section>
   )
 }

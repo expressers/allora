@@ -91,13 +91,13 @@ export default function Carbonometro() {
       </section>
 
       <section className="sec methods-sec" aria-labelledby="metodologias">
-        <h2 id="metodologias" className="statement" data-reveal>Números que se podem verificar, com as normas que o mercado exige.</h2>
+        <h2 id="metodologias" className="statement" data-reveal>Números que se podem verificar, de acordo com as normas exigidas pelo mercado.</h2>
         <ul className="methods methods-lg" aria-label="Metodologias de referência" data-reveal>
           {methods.map((m) => <li key={m}>{m}</li>)}
         </ul>
       </section>
 
-      <CtaBand title="Quer conhecer a pegada da sua empresa ou do seu evento?" text="Medimos, reduzimos e compensamos. Peça uma proposta para o Carbonómetro." topic="carbonometro" />
+      <CtaBand title="Quer descobrir a pegada de carbono da sua empresa ou do seu evento?" text="Medimos, reduzimos e compensamos. Solicite uma proposta ao Carbonómetro." topic="carbonometro" />
     </Page>
   )
 }

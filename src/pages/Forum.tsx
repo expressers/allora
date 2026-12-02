@@ -29,7 +29,7 @@ export default function Forum() {
       <section className="edition" aria-labelledby="edicao">
         <div className="edition-head">
           <h2 id="edicao" className="h-xl" data-reveal>{forum.edition}</h2>
-          <p className="mono" data-reveal>{forum.date}. {forum.venue}.</p>
+          <p className="mono" data-reveal>{forum.date}, {forum.venue}</p>
         </div>
         <div className="edition-grid">
           <figure className="ed-wide duo-hover" data-reveal><img src="/media/fnns-grupo.webp" alt="Fotografia de grupo dos participantes do 2.º Fórum Nacional de Negócios Sustentáveis" loading="lazy" /></figure>
@@ -47,7 +47,7 @@ export default function Forum() {
         <div className="ton-copy">
           <h2 id="neutro" className="h-md" data-reveal>Um fórum carbono neutro</h2>
           <p data-reveal>As emissões do 2.º Fórum foram medidas com o Carbonómetro e compensadas na totalidade, com 47 créditos de carbono cancelados.</p>
-          <TextLink href="/carbonometro/">Conhecer o Carbonómetro</TextLink>
+          <TextLink href="/carbonometro/">Descubra o Carbonómetro</TextLink>
         </div>
       </section>
 

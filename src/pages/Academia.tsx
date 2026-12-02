@@ -46,11 +46,11 @@ export default function Academia() {
       <section className="sec audience" aria-labelledby="publico">
         <h2 id="publico" className="h-md" data-reveal>Para quem</h2>
         <p className="audience-line" data-reveal>
-          {academy.audience.map((a, i) => (i ? a.toLowerCase() : a)).slice(0, -1).join(', ')} e {academy.audience[academy.audience.length - 1].toLowerCase()}. Profissionais, empresas e instituições que precisam de responder aos desafios de um mercado cada vez mais orientado para a sustentabilidade.
+          {academy.audience.map((a, i) => (i ? a.toLowerCase() : a)).slice(0, -1).join(', ')} e {academy.audience[academy.audience.length - 1].toLowerCase()}. Profissionais, empresas e instituições que necessitam de dar resposta aos desafios de um mercado cada vez mais orientado para a sustentabilidade.
         </p>
       </section>
 
-      <CtaBand title="Quer formar a sua equipa?" text="Desenhamos programas, workshops e cursos à medida da sua organização." topic="academia" />
+      <CtaBand title="Quer formar a sua equipa?" text="Desenvolvemos programas, workshops e cursos adaptados às necessidades da sua organização." topic="academia" />
     </Page>
   )
 }

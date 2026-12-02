@@ -54,7 +54,7 @@ export default function Servicos() {
       <ImageBand src="/media/verde/eolicas.webp" alt="Turbinas eólicas num campo ao pôr do sol" />
 
       <section className="sec sectors" aria-labelledby="sectores">
-        <h2 id="sectores" className="h-xl" data-reveal>Sectores onde actuamos</h2>
+        <h2 id="sectores" className="h-xl" data-reveal>Setores onde atuamos</h2>
         <ul className="sectors-list">
           {sectors.map((s, i) => <li key={s} data-reveal data-delay={i * 0.05}>{s}</li>)}
         </ul>
@@ -66,7 +66,7 @@ export default function Servicos() {
         </div>
       </section>
 
-      <CtaBand title="Não sabe por onde começar?" text="Conte-nos o desafio da sua organização. Indicamos o serviço certo e preparamos um orçamento." topic="outro" />
+      <CtaBand title="Não sabe por onde começar?" text="Descreva-nos o principal desafio da sua organização. Indicaremos o serviço mais adequado e apresentaremos um orçamento." topic="outro" />
     </Page>
   )
 }

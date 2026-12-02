@@ -10,7 +10,7 @@ export function Footer() {
       <div className="ftr-grid">
         <div className="ftr-brand">
           <a href="/" aria-label="ALLORA, página inicial"><Logo className="ftr-logo" /></a>
-          <p>Cuidamos do Amanhã Hoje.</p>
+          <p>Cuidamos do Amanhã, Hoje</p>
         </div>
         <nav className="ftr-col" aria-label="Páginas">
           <h2 className="ftr-h">Páginas</h2>
