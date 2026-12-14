@@ -195,7 +195,7 @@ export const carbon = {
     { word: 'Reduzir', text: 'O diagnóstico é transformado num plano de redução, em conformidade com o Acordo de Paris e o ODS 13, com metas que a empresa consegue acompanhar.' },
     { word: 'Compensar', text: 'O que não pode ser evitado é neutralizado com créditos de carbono certificados. O resultado pode ser comunicado juntamente com a certificação Carbono Neutro.' },
   ],
-  filda: 'Na FILDA 2026, instalámos o primeiro stand com certificação Carbono Neutro em Angola. Nos stands do BFA, do BCS e da OPAIA, os visitantes puderam descobrir a sua pegada de carbono.',
+  filda: 'Na FILDA 2026, instalámos o primeiro stand com certificação Carbono Neutro em Angola. Nos stands do BFA, do BCS e da OPAIA, os visitantes puderam descobrir a sua pegada carbónica.',
   forum: 'Emissões do 2.º Fórum Nacional de Negócios Sustentáveis. Medidas e compensadas na totalidade com 47 créditos de carbono cancelados.',
 }
 

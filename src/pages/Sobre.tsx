@@ -40,7 +40,7 @@ export default function Sobre() {
       </section>
 
       <section className="sec figures" aria-labelledby="numeros">
-        <h2 id="numeros" className="h-xl" data-reveal>Números que demonstram credibilidade.</h2>
+        <h2 id="numeros" className="h-xl" data-reveal>Números que demonstram credibilidade</h2>
         <dl className="figures-grid">
           {numbers.map((n) => (
             <div key={n.label} className="figure" data-reveal>

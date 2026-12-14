@@ -97,7 +97,7 @@ export default function Carbonometro() {
         </ul>
       </section>
 
-      <CtaBand title="Quer descobrir a pegada de carbono da sua empresa ou do seu evento?" text="Medimos, reduzimos e compensamos. Solicite uma proposta ao Carbonómetro." topic="carbonometro" />
+      <CtaBand title="Quer descobrir a pegada carbónica da sua empresa ou do seu evento?" text="Medimos, reduzimos e compensamos. Solicite uma proposta ao Carbonómetro." topic="carbonometro" />
     </Page>
   )
 }

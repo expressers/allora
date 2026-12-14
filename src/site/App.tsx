@@ -175,7 +175,7 @@ function Lens() {
         ))}
         <div className="lens-copy">
           <h2 className="lens-title">Carbonómetro</h2>
-          <p>A solução da ALLORA para medir, reduzir e compensar a pegada carbónica. Na FILDA, instalámos o primeiro stand com certificação Carbono Neutro em Angola, e cada visitante dos stands do BFA, do BCS e da OPAIA descobriu a sua pegada de carbono.</p>
+          <p>A solução da ALLORA para medir, reduzir e compensar a pegada carbónica. Na FILDA, instalámos o primeiro stand com certificação Carbono Neutro em Angola, e cada visitante dos stands do BFA, do BCS e da OPAIA descobriu a sua pegada carbónica.</p>
           <TextLink href="/carbonometro/">Ver o Carbonómetro</TextLink>
         </div>
       </div>

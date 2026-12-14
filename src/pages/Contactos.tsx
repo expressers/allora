@@ -82,7 +82,7 @@ function ContactForm() {
   return (
     <form ref={form} id="formulario" className="cform" onSubmit={submit} noValidate aria-labelledby="form-title">
       <h2 id="form-title" className="h-md">Contacte-nos</h2>
-      <p className="cform-intro">Preencha os campos e escolha a forma como pretende enviar a mensagem.</p>
+      <p className="cform-intro">Preencha os campos e selecione o canal de envio.</p>
       <div className="cform-grid">
         {field('nome', 'Nome', { autoComplete: 'name', required: true })}
         {field('empresa', 'Empresa ou instituição', { autoComplete: 'organization' }, 'Opcional')}
