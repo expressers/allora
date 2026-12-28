@@ -126,7 +126,9 @@ main { position: relative; z-index: 2; }
 .credits-counts { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px clamp(40px, 7vw, 120px); margin: 48px auto 0; }
 .credits-counts dt { font-weight: 900; font-variation-settings: 'wdth' 150; font-size: clamp(48px, 5.4vw, 88px); line-height: 0.9; letter-spacing: -0.03em; }
 .credits-counts dd { margin: 12px 0 0; font: 500 12px/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-.credits-names { list-style: none; padding: 0; margin: 72px auto 0; max-width: 980px; columns: 3 220px; column-gap: 48px; }
+.credits-group { margin-top: clamp(56px, 6vw, 80px); }
+.credits-group-title { margin: 0; font: 500 12px/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.credits-names { list-style: none; padding: 0; margin: 24px auto 0; max-width: 980px; columns: 3 220px; column-gap: 48px; }
 .credits-names li { break-inside: avoid; padding: 6px 0; font-weight: 600; font-variation-settings: 'wdth' 115; font-size: clamp(17px, 1.5vw, 22px); line-height: 1.2; }
 .credits-presence { margin: 64px auto 0; color: var(--muted); }
 

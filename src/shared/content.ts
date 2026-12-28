@@ -255,8 +255,6 @@ export const seedPaper = {
 export const cases = [
   { name: 'Fórum Nacional de Negócios Sustentáveis', text: 'A principal plataforma nacional dedicada à sustentabilidade, com conhecimento, inovação e parcerias estratégicas.', href: '/forum/', img: '/media/fnns-grupo.webp', alt: 'Participantes do 2.º Fórum Nacional de Negócios Sustentáveis' },
   { name: 'FILDA 2026', text: 'O primeiro stand em Angola com certificação Carbono Neutro, um marco para os eventos sustentáveis.', href: '/carbonometro/', img: '/media/carbonometro-opaia.webp', alt: 'Visitantes a medir a pegada no stand da OPAIA, FILDA 2026' },
-  { name: 'Academia ESG', text: 'Mais de 800 profissionais formados em sustentabilidade, ESG, ambiente e economia circular.', href: '/academia/', img: '/media/forum-oradoras.webp', alt: 'Oradoras do 2.º Fórum Nacional de Negócios Sustentáveis' },
-  { name: 'Licenciamento ambiental', text: 'Licenciamento e gestão ambiental para setores de petróleo e gás, construção, indústria, serviços e comércio.', href: '/servicos/#licenciamento-ambiental', img: '/media/terreno.webp', alt: 'Equipa da ALLORA em trabalho de campo' },
 ]
 
 export const partnerCounts = [
@@ -265,13 +263,17 @@ export const partnerCounts = [
   { value: 14, label: 'patrocinadores corporativos' },
 ]
 
-export const partners = [
+/** Só entidades ligadas ao Estado (pedido da ALLORA, 28/12/2026). Têm de ser tantas como partnerCounts[0]. */
+export const governmentPartners = [
   'Governo de Angola',
   'Ministério do Ambiente',
   'Ministério do Comércio',
   'INAPEM',
   'Porto de Luanda',
   'Sonangol',
+]
+
+export const partners = [
   'Refriango',
   'BFA',
   'Banco Millennium Atlântico',

@@ -6,7 +6,7 @@ import { Header } from '../ui/Header'
 import { TextLink } from '../ui/Page'
 import {
   CONTACT_PAGE, CTA, about, chapters, contact, forum, initiatives, mailto, numbers,
-  pages, partnerCounts, partners, presence, sectors, services, tel,
+  pages, partnerCounts, partners, governmentPartners, presence, sectors, services, tel,
 } from '../shared/content'
 import { gsap, ScrollTrigger, fmt, revealOnScroll, reduceMotion, startSmoothScroll, EASE_OUT } from '../shared/motion'
 
@@ -251,7 +251,7 @@ function Initiatives() {
   return (
     <section ref={root} id="iniciativas" className="recog">
       <div className="rc">
-        <h2 className="rc-line">{words('O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores.')}</h2>
+        <h2 className="rc-line">{words('O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores, ervas aromáticas ou espécies nativas.')}</h2>
         <p className="mono">Prémios Forbes Responsabilidade Social, 24 de abril de 2026</p>
       </div>
       <div className="rc-feature">
@@ -292,9 +292,18 @@ function Credits() {
       <dl className="credits-counts" data-reveal>
         {partnerCounts.map((c) => <div key={c.label}><dt>{c.value}</dt><dd>{c.label}</dd></div>)}
       </dl>
-      <ul className="credits-names" data-reveal aria-label="Parceiros">
-        {partners.map((p) => <li key={p}>{p}</li>)}
-      </ul>
+      <div className="credits-group" data-reveal>
+        <h4 className="credits-group-title">Entidades governamentais</h4>
+        <ul className="credits-names credits-names-gov">
+          {governmentPartners.map((p) => <li key={p}>{p}</li>)}
+        </ul>
+      </div>
+      <div className="credits-group" data-reveal>
+        <h4 className="credits-group-title">Parceiros estratégicos e patrocinadores</h4>
+        <ul className="credits-names">
+          {partners.map((p) => <li key={p}>{p}</li>)}
+        </ul>
+      </div>
       <p className="credits-presence" data-reveal>
         Com parceiros em {presence.slice(0, -1).join(', ')} e {presence[presence.length - 1]}.
       </p>

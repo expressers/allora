@@ -19,7 +19,7 @@ function SeedPaper() {
     }, root)
     return () => ctx.revert()
   }, [])
-  const words = 'O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores.'.split(' ')
+  const words = 'O Papel Semente venceu. Um papel que, depois de usado, pode ser plantado e dar origem a flores, ervas aromáticas ou espécies nativas.'.split(' ')
   return (
     <section ref={root} className="sec seed" aria-labelledby="papel-semente">
       <h2 id="papel-semente" className="seed-line">{words.map((w, i) => <span key={i} className="w">{w} </span>)}</h2>
